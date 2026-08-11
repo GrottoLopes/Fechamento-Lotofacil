@@ -1,7 +1,7 @@
 {
   "name": "lotofacil",
   "version": "1.0.0",
-  "description": "",
+  "description": "Calculo automático para criar jogos com fechamento na loto fácil - Tudo não passa de um projeto para treinar javascript",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -13,5 +13,13 @@
   "dependencies": {
     "csv-parser": "^3.2.1",
     "xlsx": "^0.18.5"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GrottoLopes/Fechamento-Lotofacil.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GrottoLopes/Fechamento-Lotofacil/issues"
+  },
+  "homepage": "https://github.com/GrottoLopes/Fechamento-Lotofacil#readme"
 }
